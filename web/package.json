@@ -1,0 +1,44 @@
+{
+  "name": "novel-studio-web",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "serve:fixture": "node scripts/serve.mjs --fixture --port 4199",
+    "test:format": "node tests/format.test.mjs",
+    "test:transport": "node tests/transport.test.mjs",
+    "test:progress": "node tests/production-progress.test.mjs",
+    "test:chapter-memory": "node tests/chapter-memory.test.mjs",
+    "test:memory-tools": "node tests/memory-tools-fixture.test.mjs",
+    "test:ui": "npm run build && node tests/navigation-cleanup.test.mjs",
+    "test:integration": "npm run build && node tests/v3-creation.test.mjs",
+    "test:models": "npm run build && node tests/v2-models.test.mjs",
+    "test:generation": "npm run build && node tests/generation-timeout.test.mjs",
+    "test:bot": "npm run build && node tests/bot-supervisor.test.mjs",
+    "test:bot-workbench": "npm run build && node tests/bot-workbench.test.mjs",
+    "test:bot-guidance": "npm run build && node tests/bot-guidance.test.mjs",
+    "test:v2": "npm run build && node tests/v2-integration.test.mjs",
+    "test:v2-models": "npm run build && node tests/v2-models.test.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.4",
+    "@xyflow/react": "^12.12.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "playwright-core": "^1.49.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}

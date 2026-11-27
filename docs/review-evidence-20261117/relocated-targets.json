@@ -1,0 +1,252 @@
+﻿[
+    {
+        "path":  ".nstest-03c6bdd75ce2",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-03c6bdd75ce2"
+    },
+    {
+        "path":  ".nstest-03c9f1a5356e",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-03c9f1a5356e"
+    },
+    {
+        "path":  ".nstest-047fe51f932c",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-047fe51f932c"
+    },
+    {
+        "path":  ".nstest-048ac045f519",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-048ac045f519"
+    },
+    {
+        "path":  ".nstest-09fc0181acfe",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-09fc0181acfe"
+    },
+    {
+        "path":  ".nstest-0cc35c09fab4",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-0cc35c09fab4"
+    },
+    {
+        "path":  ".nstest-15efafda3a0d",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-15efafda3a0d"
+    },
+    {
+        "path":  ".nstest-275963d48d98",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-275963d48d98"
+    },
+    {
+        "path":  ".nstest-309601910394",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-309601910394"
+    },
+    {
+        "path":  ".nstest-36058fa7c129",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-36058fa7c129"
+    },
+    {
+        "path":  ".nstest-36b116c75f60",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-36b116c75f60"
+    },
+    {
+        "path":  ".nstest-3a3bd5578257",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-3a3bd5578257"
+    },
+    {
+        "path":  ".nstest-409f59515bc9",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-409f59515bc9"
+    },
+    {
+        "path":  ".nstest-5cc3a9fad97e",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-5cc3a9fad97e"
+    },
+    {
+        "path":  ".nstest-60064d1dd671",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-60064d1dd671"
+    },
+    {
+        "path":  ".nstest-60bff467c9b3",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-60bff467c9b3"
+    },
+    {
+        "path":  ".nstest-649d93f2dfe0",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-649d93f2dfe0"
+    },
+    {
+        "path":  ".nstest-6abbcfa2e7da",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-6abbcfa2e7da"
+    },
+    {
+        "path":  ".nstest-6ce328d1e9ea",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-6ce328d1e9ea"
+    },
+    {
+        "path":  ".nstest-736049372c72",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-736049372c72"
+    },
+    {
+        "path":  ".nstest-8cf4446e1b1b",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-8cf4446e1b1b"
+    },
+    {
+        "path":  ".nstest-8dedf85f613f",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-8dedf85f613f"
+    },
+    {
+        "path":  ".nstest-95c8d583ac01",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-95c8d583ac01"
+    },
+    {
+        "path":  ".nstest-96b8dacf0d67",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-96b8dacf0d67"
+    },
+    {
+        "path":  ".nstest-9fbc8386c754",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-9fbc8386c754"
+    },
+    {
+        "path":  ".nstest-a002b3f156c0",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-a002b3f156c0"
+    },
+    {
+        "path":  ".nstest-acac75c8c6c7",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-acac75c8c6c7"
+    },
+    {
+        "path":  ".nstest-b70fc988ec1d",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-b70fc988ec1d"
+    },
+    {
+        "path":  ".nstest-c2e0df8011ca",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-c2e0df8011ca"
+    },
+    {
+        "path":  ".nstest-c59814a3eb02",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-c59814a3eb02"
+    },
+    {
+        "path":  ".nstest-c6920a30fe53",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-c6920a30fe53"
+    },
+    {
+        "path":  ".nstest-ce18099cbba4",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-ce18099cbba4"
+    },
+    {
+        "path":  ".nstest-db21c2f36d94",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-db21c2f36d94"
+    },
+    {
+        "path":  ".nstest-db7a6d3ceae7",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-db7a6d3ceae7"
+    },
+    {
+        "path":  ".nstest-e1e66f8ddbd4",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-e1e66f8ddbd4"
+    },
+    {
+        "path":  ".nstest-e7bb8692e676",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-e7bb8692e676"
+    },
+    {
+        "path":  ".nstest-e923df445dc3",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-e923df445dc3"
+    },
+    {
+        "path":  ".nstest-ef6c36a09ca2",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-ef6c36a09ca2"
+    },
+    {
+        "path":  ".nstest-f1768ebb1163",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-f1768ebb1163"
+    },
+    {
+        "path":  ".nstest-f443b5199fde",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-f443b5199fde"
+    },
+    {
+        "path":  ".nstest-f52ffe22120f",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-f52ffe22120f"
+    },
+    {
+        "path":  ".nstest-f55085d9e663",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-f55085d9e663"
+    },
+    {
+        "path":  ".nstest-f7b3b5322294",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-f7b3b5322294"
+    },
+    {
+        "path":  ".nstest-fa5728bb9c44",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-fa5728bb9c44"
+    },
+    {
+        "path":  ".nstest-feabcf1b6ed8",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\.nstest-feabcf1b6ed8"
+    },
+    {
+        "path":  "__pycache__",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\__pycache__"
+    },
+    {
+        "path":  "_v2-smoke",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\_v2-smoke"
+    },
+    {
+        "path":  "novel_studio/__pycache__",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\novel_studio\\__pycache__"
+    },
+    {
+        "path":  "novel_studio/v2/__pycache__",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\novel_studio\\v2\\__pycache__"
+    },
+    {
+        "path":  "tests/__pycache__",
+        "action":  "relocated",
+        "destination":  "E:\\codex\\review-cleanup-20261117\\retained-temporary\\tests\\__pycache__"
+    }
+]

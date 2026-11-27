@@ -1,0 +1,188 @@
+[
+  {
+    "name": "build",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "build"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 6.703
+  },
+  {
+    "name": "test:format",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:format"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 0.782
+  },
+  {
+    "name": "test:ui",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:ui"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 15.968
+  },
+  {
+    "name": "test:integration",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:integration"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 11.797
+  },
+  {
+    "name": "test:bot",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:bot"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 12.266
+  },
+  {
+    "name": "test:bot-workbench",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:bot-workbench"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 35.094
+  },
+  {
+    "name": "test:v2",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:v2"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 41.89
+  },
+  {
+    "name": "test:models",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:models"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 15.532
+  },
+  {
+    "name": "test:generation",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      "npm",
+      "run",
+      "test:generation"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 38.765
+  },
+  {
+    "name": "long-memory",
+    "command": [
+      "node",
+      "tests/long-memory.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 5.0
+  },
+  {
+    "name": "memory-lifecycle",
+    "command": [
+      "node",
+      "tests/memory-lifecycle.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 3.375
+  },
+  {
+    "name": "steward-bookshelf",
+    "command": [
+      "node",
+      "tests/steward-bookshelf.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 14.625
+  },
+  {
+    "name": "v2-automatic",
+    "command": [
+      "node",
+      "tests/v2-automatic.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 4.297
+  },
+  {
+    "name": "v2-observation",
+    "command": [
+      "node",
+      "tests/v2-observation.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 1,
+    "seconds": 6.734
+  },
+  {
+    "name": "observation-text",
+    "command": [
+      "node",
+      "tests/observation-text.test.mjs"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\before\\web",
+    "exit_code": 0,
+    "seconds": 0.375
+  }
+]

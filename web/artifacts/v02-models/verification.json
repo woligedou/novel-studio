@@ -1,0 +1,26 @@
+{
+  "verified": "2026-11-15T07:13:43.978Z",
+  "upstream": "controlled local HTTP, not paid providers",
+  "protocols": [
+    "openai-chat",
+    "anthropic",
+    "gemini"
+  ],
+  "checks": [
+    "native SELECT model IDs from upstream",
+    "protocol-specific real HTTP request and response",
+    "catalogs survive page reload",
+    "provider-isolated choices",
+    "unsaved credential guard",
+    "credential update invalidates list",
+    "failed refresh retains prior list",
+    "empty list no fabricated choices",
+    "saved keys never repopulate DOM",
+    "delete confirmation and cancellation",
+    "delete clears only own routes and catalog",
+    "unrelated unsaved routes preserved",
+    "deleted provider stays deleted after refresh",
+    "no page overflow 390/768/1440",
+    "no browser errors"
+  ]
+}

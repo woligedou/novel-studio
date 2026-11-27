@@ -1,0 +1,22 @@
+# 运行时数据（用户作品与记忆快照）
+/data/
+*.db
+*.db-wal
+*.db-shm
+
+# 测试临时目录（正常应被清理，异常中断时可能残留）
+.nstest-*/
+.mv-test-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 前端依赖与构建缓存（由前端会话管理，后端只读 web/dist）
+web/node_modules/
+web/.npm-cache/
+web/dist/*.map
+
+# 本地日志
+*.log

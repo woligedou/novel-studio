@@ -1,0 +1,52 @@
+{
+  "verified": "2026-11-19T05:10:28.864Z",
+  "isolated": true,
+  "tasks": [
+    "bot_ee6fbadbdced446fbf7c5d25d0cc27e3",
+    "bot_84ec206f06f94743a5d1c07614556519",
+    "bot_b38bf3d802864df2b7be64f2c5b403de"
+  ],
+  "calls": [
+    {
+      "role": "steward",
+      "kind": "plan"
+    },
+    {
+      "role": "steward",
+      "kind": "plan"
+    },
+    {
+      "role": "chief",
+      "kind": "chief"
+    },
+    {
+      "role": "steward",
+      "kind": "report"
+    },
+    {
+      "role": "steward",
+      "kind": "plan"
+    },
+    {
+      "role": "chief",
+      "kind": "chief"
+    }
+  ],
+  "checks": [
+    "supervisor default",
+    "discussion does not dispatch",
+    "chapter scope",
+    "real chief delegation",
+    "shared call budget",
+    "author approval boundary",
+    "parent and child observations",
+    "reasoning and output separation",
+    "chief review navigation",
+    "persistent history",
+    "draft navigation guard",
+    "project isolation",
+    "legacy tab",
+    "delegated cancellation",
+    "desktop and mobile no overflow"
+  ]
+}

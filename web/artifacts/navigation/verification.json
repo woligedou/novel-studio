@@ -1,0 +1,19 @@
+{
+  "verified": "2026-11-19T09:57:56.854Z",
+  "isolated": true,
+  "checks": [
+    "five primary tabs",
+    "default Bot workspace",
+    "secondary author and memory data",
+    "model and log tools",
+    "Bot/chief/canvas unsaved navigation guards",
+    "draft persistence",
+    "save check and author commit",
+    "read-only legacy archive and exact export",
+    "archive absent without records",
+    "old query compatibility",
+    "no legacy generation or settings requests",
+    "desktop/mobile navigation and helper panel",
+    "no browser exceptions"
+  ]
+}

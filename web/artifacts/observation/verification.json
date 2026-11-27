@@ -1,0 +1,23 @@
+{
+  "verified": "2026-11-15T15:01:13.181Z",
+  "checks": [
+    "live before completion",
+    "delimiter across snapshots",
+    "headings and lists",
+    "literal fenced text",
+    "safe literal HTML",
+    "raw view and export fidelity",
+    "stable completed DOM",
+    "follow tail and reading position",
+    "reasoning separated from prose",
+    "partial credential redaction",
+    "close keeps running",
+    "history after refresh",
+    "cancel preserves artifact",
+    "incomplete stream rejected",
+    "no reasoning state",
+    "chapter isolation",
+    "desktop mobile layout"
+  ],
+  "calls": 3
+}

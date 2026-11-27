@@ -1,0 +1,116 @@
+.bot-page .v2-page-head h1 { display: flex; align-items: center; gap: 9px; letter-spacing: 0; }
+.bot-tabs { display: flex; gap: 24px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+.bot-tabs button { display: inline-flex; align-items: center; gap: 7px; padding: 11px 0; background: transparent; border: 0; border-bottom: 2px solid transparent; color: var(--muted); font: inherit; cursor: pointer; }
+.bot-tabs button[aria-selected="true"] { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+.bot-authority { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 0 0 20px; color: var(--muted); font-size: 12px; }
+.bot-authority strong { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 13px; }
+.bot-layout { display: grid; grid-template-columns: minmax(0, 1fr) 258px; gap: 32px; align-items: start; }
+.bot-main, .bot-history { min-width: 0; }
+.bot-compose, .bot-task, .bot-empty { padding: 0 0 26px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
+.bot-section-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.bot-section-head h2, .bot-history h2, .bot-empty h2, .bot-no-project h2 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 18px; letter-spacing: 0; }
+.bot-section-head h3, .bot-reply h3, .bot-dispatches h3 { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 15px; }
+.bot-compose-options { display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, 180px); gap: 14px; align-items: start; margin-top: 14px; }
+.bot-compose-options:has(#bot-chapter) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(110px, 140px); }
+.bot-compose-actions { margin-top: 16px; }
+.bot-compose .textarea { min-height: 132px; }
+.bot-active { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 12px; }
+.bot-active > span:first-child { display: inline-flex; align-items: center; gap: 6px; flex: 1; min-width: 180px; }
+.bot-author-request { padding: 12px 0 18px; }
+.bot-author-request > span { color: var(--muted); font-size: 12px; }
+.bot-author-request p { margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; }
+.bot-reply { border-left: 3px solid var(--primary); padding-left: 18px; margin: 0 0 24px; }
+.bot-returned { min-width: 0; font-size: 13px; line-height: 1.8; overflow-wrap: anywhere; white-space: pre-wrap; }
+.bot-returned p { margin: 10px 0; }
+.bot-returned h4 { margin: 16px 0 8px; font-size: 14px; }
+.bot-returned hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
+.bot-returned pre, .bot-step-details pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.7 var(--font-mono, monospace); background: var(--surface-2); padding: 12px; border-radius: 4px; }
+.bot-returned blockquote { margin: 10px 0; border-left: 2px solid var(--line); padding-left: 14px; color: var(--muted); }
+.bot-returned-item { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; padding: 3px 0; }
+.bot-dispatches { margin: 24px 0; }
+.bot-timeline { list-style: none; margin: 18px 0 0; padding: 0; }
+.bot-step { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 14px; position: relative; padding-bottom: 22px; }
+.bot-step::before { content: ""; width: 1px; background: var(--line); position: absolute; left: 12px; top: 26px; bottom: 0; }
+.bot-step:last-child::before { display: none; }
+.bot-step-marker { display: flex; width: 26px; height: 26px; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; font-size: 12px; background: var(--surface); }
+.bot-step.is-completed .bot-step-marker { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+.bot-step.is-running .bot-step-marker, .bot-step.is-dispatching .bot-step-marker { border-color: var(--primary); color: var(--primary); }
+.bot-step-body { min-width: 0; }
+.bot-step-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; min-height: 26px; }
+.bot-step-heading h4 { font-size: 14px; margin: 0; }
+.bot-step-heading > span, .bot-step-agent { color: var(--muted); font-size: 12px; }
+.bot-step-body > p { line-height: 1.7; font-size: 13px; margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bot-step-body > .bot-step-agent { margin: 2px 0 10px; font-size: 12px; }
+.bot-step-summary { padding-top: 6px; }
+.bot-step-body .v2-actions { margin-top: 12px; }
+.bot-step-details, .bot-task-meta { margin-top: 12px; color: var(--muted); font-size: 12px; }
+.bot-step-details summary, .bot-task-meta summary, .bot-call summary { cursor: pointer; overflow-wrap: anywhere; }
+.bot-step-details h5 { font-size: 12px; margin: 12px 0 6px; }
+.bot-step-details dl, .bot-task-meta dl { display: grid; gap: 8px; margin: 12px 0; }
+.bot-step-details dl > div, .bot-task-meta dl > div { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 8px; }
+.bot-step-details dd, .bot-task-meta dd { margin: 0; overflow-wrap: anywhere; }
+.bot-calls { padding-top: 20px; margin-top: 22px; border-top: 1px solid var(--line); }
+.bot-calls > .field { max-width: 380px; margin-bottom: 14px; }
+.bot-call { border-bottom: 1px solid var(--line); padding: 12px 0; font-size: 13px; }
+.bot-call > summary > span { margin-right: 14px; }
+.bot-call-pane { margin: 12px 0; }
+.bot-call-pane > summary { font-size: 12px; color: var(--muted); }
+.bot-history { padding-left: 22px; border-left: 1px solid var(--line); max-height: calc(100vh - 240px); overflow-y: auto; position: sticky; top: 16px; }
+.bot-history h2 { font-size: 15px; margin-bottom: 12px; }
+.bot-history-item { display: flex; flex-direction: column; align-items: stretch; gap: 7px; width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line); color: inherit; padding: 14px 10px; cursor: pointer; }
+.bot-history-item.is-active { background: var(--primary-soft); box-shadow: inset 3px 0 var(--primary); }
+.bot-history-item > strong { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; font-size: 13px; font-weight: 500; line-height: 1.65; }
+.bot-history-item > span, .bot-history-item > small { font-size: 11px; color: var(--muted); line-height: 1.7; }
+.bot-empty p, .bot-no-project p { color: var(--muted); line-height: 1.8; }
+.bot-legacy-head { margin-bottom: 22px; }
+.bot-page .btn { max-width: 100%; }
+.bot-page .btn-label { white-space: normal; overflow-wrap: anywhere; }
+.bot-quick-tools,.bot-work-tools{display:flex;flex-wrap:wrap;gap:5px;padding:0 0 18px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.bot-compose .textarea{min-height:88px}
+.bot-author-request{margin:0 0 22px;padding:12px 16px;background:var(--surface-2);border-radius:6px}
+.bot-reply{border-left:0;padding-left:0;margin-bottom:24px}
+.bot-waiting{display:flex;gap:8px;align-items:center;color:var(--warn);font-size:13px}
+.bot-decisions{padding:22px 0;margin:18px 0;border-top:1px solid var(--line)}
+.bot-decisions>h3{display:flex;align-items:center;gap:8px;font-size:16px;margin:0 0 18px}
+.bot-question,.bot-decisions>fieldset{border:0;padding:0;margin:18px 0;min-width:0}
+.bot-question legend,.bot-decisions>fieldset legend{font-size:15px;font-weight:600;margin-bottom:12px;padding:0;overflow-wrap:anywhere}
+.bot-choice{display:flex;align-items:flex-start;gap:10px;padding:12px 10px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px;line-height:1.7}
+.bot-choice.is-selected{background:var(--primary-soft)}
+.bot-choice>input{margin:5px 0 0;flex:none}
+.bot-choice>span{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.bot-choice strong{font-weight:600}.bot-choice small{display:inline-block;margin-left:10px;color:var(--primary);font-size:11px;font-weight:500}
+.bot-choice span>span{color:var(--muted);margin-top:4px}
+.bot-recommendation{font-size:13px;line-height:1.8;color:var(--primary);background:var(--primary-soft);padding:10px 12px;border-radius:4px}
+.bot-receipt{display:flex;align-items:center;gap:7px;color:var(--primary);font-size:13px;margin:16px 0}
+.bot-warning{color:var(--warn);font-size:13px;line-height:1.8}
+.bot-delivery-content{margin:16px 0}.bot-delivery-content>summary{cursor:pointer;font-size:13px;color:var(--muted);margin-bottom:12px}
+.bot-prose{font-size:15px;line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere;max-height:480px;overflow:auto;padding:4px 8px 12px 0}
+.bot-decisions .v2-actions{margin:16px 0}.bot-decisions .textarea{margin:9px 0;min-width:0;max-width:100%}
+.bot-memory-choice{padding:14px 0;border-bottom:1px solid var(--line)}
+.bot-memory-choice>label{font-size:13px}.bot-memory-choice blockquote{font-size:12px;color:var(--muted);margin:6px 0;line-height:1.8}
+.bot-check-issue{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line)}.bot-check-issue p{white-space:pre-wrap;line-height:1.75}
+.bot-work-panel{min-height:55vh;max-height:68vh;overflow:auto;min-width:0}
+.bot-work-panel>.v2-page{padding:10px 12px}
+.bot-editor-layout{display:grid;grid-template-columns:180px minmax(260px,1fr) 250px;min-height:580px}
+.bot-editor-layout .pane{min-width:0}.bot-editor-layout .editor-sheet{padding:15px 18px}
+.bot-editor-layout .editor-scroll{max-height:60vh;overflow:auto}
+.bot-work-panel .v2-studio{min-height:580px}
+@media (max-width: 1100px) {
+  .bot-layout { grid-template-columns: minmax(0, 1fr) 210px; gap: 22px; }
+  .bot-history { padding-left: 16px; }
+  .bot-compose-options:has(#bot-chapter) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .bot-page { padding: 18px !important; }
+  .bot-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .bot-history { position: static; max-height: none; padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .bot-section-head { align-items: flex-start; flex-wrap: wrap; }
+  .bot-section-head h2 { font-size: 17px; }
+  .bot-compose-options, .bot-compose-options:has(#bot-chapter) { grid-template-columns: minmax(0, 1fr); }
+  .bot-compose-options > .field:last-child { max-width: 180px; }
+  .bot-authority { gap: 8px; line-height: 1.8; }
+  .bot-authority > span:last-child { flex-basis: 100%; }
+  .bot-step { gap: 10px; }
+  .bot-step-heading { justify-content: flex-start; }
+  .bot-tabs { gap: 22px; }
+}

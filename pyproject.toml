@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-studio"
+version = "0.4.0"
+description = "novel-studio v0.3：本地单用户六阶成文小说工作台"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+dependencies = []
+
+[project.scripts]
+novel-studio = "novel_studio.server:main"
+
+[tool.setuptools]
+packages = ["novel_studio"]
+
+[tool.setuptools.package-data]
+novel_studio = ["*.sql"]

@@ -1,0 +1,20 @@
+﻿{
+  "second_needs_review": true,
+  "agent_records_contain_pending_prose": true,
+  "long_memory_pending_hits": 0,
+  "tool_search": {
+    "items": [
+      {
+        "id": "chapter:chap_6d69aa8857254a9f8633264cf8194c9f:1",
+        "title": "第2章已签收正文",
+        "kind": "chapter",
+        "revision": 1,
+        "source": "chap_6d69aa8857254a9f8633264cf8194c9f",
+        "summary": "过期线索独有标记。"
+      }
+    ],
+    "total": 1,
+    "next_offset": null,
+    "coverage": "partial"
+  }
+}

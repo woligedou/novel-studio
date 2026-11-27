@@ -1,0 +1,28 @@
+{
+  "verified": "2026-11-19T09:58:20.550Z",
+  "upstream": "controlled local fixture, not literary validation",
+  "artifacts": 14,
+  "checks": [
+    "model discovery and real call distinction",
+    "per-node route UI and incomplete selection validation",
+    "six drafts plus actor and judge",
+    "pause skeleton",
+    "judge major blocks final",
+    "unsaved author decision navigation guard",
+    "author issue decision enters final prompt",
+    "invalid review blocks final and retains output",
+    "parent exact output",
+    "explicit adoption changes unsaved draft only",
+    "draft untouched",
+    "layout persistence",
+    "keyboard selection and movement persistence",
+    "failure log context",
+    "cancel retains versions",
+    "manual version stales downstream",
+    "sample import generation and selection UI",
+    "per-character voice selection",
+    "logs and credential redaction",
+    "mobile and desktop render",
+    "no browser exceptions"
+  ]
+}

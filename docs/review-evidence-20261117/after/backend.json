@@ -1,0 +1,40 @@
+[
+  {
+    "name": "backend",
+    "command": [
+      "C:\\Users\\lenovo\\py312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-t",
+      ".",
+      "-v"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\after",
+    "exit_code": 0,
+    "seconds": 143.485
+  },
+  {
+    "name": "vendor",
+    "command": [
+      "C:\\Users\\lenovo\\py312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "vendor/memory_vault/tests",
+      "-t",
+      "vendor",
+      "-v"
+    ],
+    "cwd": "E:\\小说研究\\novel-studio-v0.1\\.review-20261117\\after",
+    "exit_code": 0,
+    "seconds": 2.687
+  }
+]

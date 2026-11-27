@@ -1,0 +1,43 @@
+{
+  "verified": "2026-11-20T09:53:53.649Z",
+  "isolated": true,
+  "calls": [
+    "chief",
+    "chief",
+    "character_planner",
+    "world_planner",
+    "book_planner",
+    "book_planner",
+    "arc_planner",
+    "section_planner",
+    "chapter_planner",
+    "skeleton",
+    "action",
+    "scene",
+    "rhetoric",
+    "voice",
+    "actor",
+    "judge",
+    "final",
+    "actor",
+    "reader",
+    "judge",
+    "character_planner",
+    "world_planner",
+    "book_planner"
+  ],
+  "checks": [
+    "direction approval",
+    "book through ending",
+    "arc and sections",
+    "current section chapters",
+    "idempotent handoff",
+    "full six-stage chain",
+    "no automatic prose adoption",
+    "blind reader review",
+    "revision persistence",
+    "parent staleness",
+    "cancellation",
+    "desktop mobile no overflow"
+  ]
+}

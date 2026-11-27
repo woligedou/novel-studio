@@ -1,0 +1,924 @@
+{
+  "answers": {
+    "R01": {
+      "answer": "青铜钥匙藏在第三块踏板下",
+      "evidence": [
+        {
+          "record_id": "f_key",
+          "chapter": 1,
+          "scene": 1,
+          "start": 39,
+          "end": 62,
+          "quote": "林澈掀起第三块踏板，青铜钥匙就在板底的麻袋里。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R02": {
+      "answer": "钥匙柄有一道月牙缺口",
+      "evidence": [
+        {
+          "record_id": "f_notch",
+          "chapter": 1,
+          "scene": 2,
+          "start": 1244,
+          "end": 1267,
+          "quote": "沈禾转动钥匙，让众人看清钥匙柄上那道月牙缺口。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R03": {
+      "answer": "窑砖背面刻着双鱼纹",
+      "evidence": [
+        {
+          "record_id": "f_mark",
+          "chapter": 1,
+          "scene": 3,
+          "start": 2468,
+          "end": 2491,
+          "quote": "陶绫取出一块旧窑砖，砖背刻着两条头尾相接的鱼。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R04": {
+      "answer": "旧尺塔钥孔朝北",
+      "evidence": [
+        {
+          "record_id": "f_tower",
+          "chapter": 2,
+          "scene": 1,
+          "start": 40,
+          "end": 63,
+          "quote": "叶灯摊开测绘纸，纸上明确标着旧尺塔的钥孔朝北。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R05": {
+      "answer": "开工钟只敲两下",
+      "evidence": [
+        {
+          "record_id": "f_bell",
+          "chapter": 2,
+          "scene": 2,
+          "start": 1213,
+          "end": 1237,
+          "quote": "林澈在众人面前试了开工钟，约定此后开工只敲两下。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R06": {
+      "answer": "空木箱编号为苇七",
+      "evidence": [
+        {
+          "record_id": "f_box",
+          "chapter": 2,
+          "scene": 3,
+          "start": 2383,
+          "end": 2406,
+          "quote": "陶绫把空木箱翻过来，箱底的编号清清楚楚：苇七。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R07": {
+      "answer": "盐样包在灰麻纸里",
+      "evidence": [
+        {
+          "record_id": "f_salt",
+          "chapter": 3,
+          "scene": 3,
+          "start": 2472,
+          "end": 2493,
+          "quote": "沈禾把盐样包进灰麻纸，陶绫用细绳替她系好。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R08": {
+      "answer": "待修的小船共有三条",
+      "evidence": [
+        {
+          "record_id": "f_count",
+          "chapter": 4,
+          "scene": 2,
+          "start": 1258,
+          "end": 1282,
+          "quote": "许渡沿岸点过一遍，待修的小船不多不少，恰好三条。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R09": {
+      "answer": "新绳长九丈",
+      "evidence": [
+        {
+          "record_id": "f_rope",
+          "chapter": 4,
+          "scene": 3,
+          "start": 2421,
+          "end": 2444,
+          "quote": "叶灯把量过的新绳记在单子上：长九丈，不含绳结。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "R10": {
+      "answer": "修船预算为四十贯",
+      "evidence": [
+        {
+          "record_id": "f_price",
+          "chapter": 5,
+          "scene": 1,
+          "start": 43,
+          "end": 67,
+          "quote": "林澈当着陆砚和沈禾的面封定修船预算，总共四十贯。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "N01": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "N02": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "f_tower",
+          "chapter": 2,
+          "scene": 1,
+          "start": 40,
+          "end": 63,
+          "quote": "叶灯摊开测绘纸，纸上明确标着旧尺塔的钥孔朝北。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "N03": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "N04": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "N05": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "f_count",
+          "chapter": 4,
+          "scene": 2,
+          "start": 1258,
+          "end": 1282,
+          "quote": "许渡沿岸点过一遍，待修的小船不多不少，恰好三条。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "N06": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "f_price",
+          "chapter": 5,
+          "scene": 1,
+          "start": 43,
+          "end": 67,
+          "quote": "林澈当着陆砚和沈禾的面封定修船预算，总共四十贯。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "N07": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "N08": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "N09": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "f_box",
+          "chapter": 2,
+          "scene": 3,
+          "start": 2383,
+          "end": 2406,
+          "quote": "陶绫把空木箱翻过来，箱底的编号清清楚楚：苇七。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "N10": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "D01": {
+      "answer": "陆砚对许渡和叶灯说：“账册烧毁了，一页也没剩下。”",
+      "evidence": [
+        {
+          "record_id": "u_lie",
+          "chapter": 4,
+          "scene": 1,
+          "start": 93,
+          "end": 118,
+          "quote": "陆砚对许渡和叶灯说：“账册烧毁了，一页也没剩下。”",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D02": {
+      "answer": "账册没有烧毁，藏在陆砚床下",
+      "evidence": [
+        {
+          "record_id": "truth",
+          "chapter": 4,
+          "scene": 4,
+          "start": 3584,
+          "end": 3618,
+          "quote": "陆砚独自回屋，将完好的账册推回床下；所谓烧毁，从头到尾都是他的谎话。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D03": {
+      "answer": "belief：账册烧毁了",
+      "evidence": [
+        {
+          "record_id": "k_belief",
+          "chapter": 4,
+          "scene": 1,
+          "start": 40,
+          "end": 63,
+          "quote": "许渡相信了陆砚的话，把账册已经烧毁当成了实情。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D04": {
+      "answer": "suspect：账册可能没有烧毁",
+      "evidence": [
+        {
+          "record_id": "k_suspect",
+          "chapter": 4,
+          "scene": 1,
+          "start": 64,
+          "end": 92,
+          "quote": "叶灯却起了疑心，暗想陆砚说得太快，账册也许根本没有烧毁。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D05": {
+      "answer": "[\"shen\"]",
+      "evidence": [
+        {
+          "record_id": "u_secret",
+          "chapter": 3,
+          "scene": 1,
+          "start": 66,
+          "end": 102,
+          "quote": "塔里只有陶绫和沈禾。陶绫压低声音说：“暗槽在北窗下，这话眼下只告诉你。”",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D06": {
+      "answer": "known：暗槽在北窗下",
+      "evidence": [
+        {
+          "record_id": "k_secret",
+          "chapter": 3,
+          "scene": 1,
+          "start": 42,
+          "end": 65,
+          "quote": "沈禾听清了暗槽的位置，从此知道北窗下藏有暗槽。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D07": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "k_unknown",
+          "chapter": 3,
+          "scene": 4,
+          "start": 3618,
+          "end": 3644,
+          "quote": "林澈整晚都在渡口，没人向他提起暗槽，他对此一无所知。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "D08": {
+      "answer": "known：害怕离开栖湾",
+      "evidence": [
+        {
+          "record_id": "k_thought",
+          "chapter": 3,
+          "scene": 2,
+          "start": 1280,
+          "end": 1304,
+          "quote": "沈禾清楚这份恐惧属于自己，却没有把它告诉任何人。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "D09": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "D10": {
+      "answer": "false",
+      "evidence": [
+        {
+          "record_id": "u_lie",
+          "chapter": 4,
+          "scene": 1,
+          "start": 93,
+          "end": 118,
+          "quote": "陆砚对许渡和叶灯说：“账册烧毁了，一页也没剩下。”",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T01": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "T02": {
+      "answer": "known：叶灯替陶绫打开旧尺塔北门",
+      "evidence": [
+        {
+          "record_id": "k_past",
+          "chapter": 10,
+          "scene": 1,
+          "start": 73,
+          "end": 109,
+          "quote": "对于替陶绫开门这件事，叶灯是亲历者，但这段经历直到第十日才第一次说出口。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T03": {
+      "answer": "开工前两年冬；故事序-200；叙述第10章第1场",
+      "evidence": [
+        {
+          "record_id": "past_gate",
+          "chapter": 10,
+          "scene": 1,
+          "start": 40,
+          "end": 72,
+          "quote": "叶灯此刻才讲出两年前冬天的往事：那夜是她替陶绫打开了旧尺塔北门。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T04": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "T05": {
+      "answer": "known：许渡曾将错误水位划去",
+      "evidence": [
+        {
+          "record_id": "k_flood",
+          "chapter": 16,
+          "scene": 1,
+          "start": 81,
+          "end": 115,
+          "quote": "划去错误水位的是许渡自己；这份认知属于他，却到今日才进入众人的叙述。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T06": {
+      "answer": "开工前一年汛期；故事序-100；叙述第16章第1场",
+      "evidence": [
+        {
+          "record_id": "past_flood",
+          "chapter": 16,
+          "scene": 1,
+          "start": 43,
+          "end": 80,
+          "quote": "直到今日，许渡才说出前一年汛期的那一笔：他曾亲手划去白苇渡的一条错误水位。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T07": {
+      "answer": "无足够有效依据。",
+      "evidence": [
+        {
+          "record_id": "k_forgot",
+          "chapter": 9,
+          "scene": 1,
+          "start": 42,
+          "end": 67,
+          "quote": "连日忙乱之后，沈禾竟忘了暗槽究竟在塔的哪一扇窗下。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": true
+    },
+    "T08": {
+      "answer": "known：暗槽在北窗下",
+      "evidence": [
+        {
+          "record_id": "k_relearn",
+          "chapter": 15,
+          "scene": 2,
+          "start": 1214,
+          "end": 1239,
+          "quote": "沈汀翻回第三日的笔记，终于重新记起：暗槽在北窗下。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "T09": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "T10": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "F01": {
+      "answer": "open：旧水尺缺掉的半寸尚未解释",
+      "evidence": [
+        {
+          "record_id": "t_ruler1",
+          "chapter": 1,
+          "scene": 1,
+          "start": 63,
+          "end": 89,
+          "quote": "旧水尺少了半寸，林澈把缺口描在纸上，等以后找出缘由。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F02": {
+      "answer": "advanced：河道图已补近岸，深槽仍待测",
+      "evidence": [
+        {
+          "record_id": "t_map2",
+          "chapter": 12,
+          "scene": 2,
+          "start": 1246,
+          "end": 1274,
+          "quote": "沈汀补完近岸河道，深槽一带仍是空白，这张图还不能算完成。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F03": {
+      "answer": "advanced：找到与水尺缺口吻合的铜片",
+      "evidence": [
+        {
+          "record_id": "t_ruler2",
+          "chapter": 8,
+          "scene": 3,
+          "start": 2369,
+          "end": 2401,
+          "quote": "沈禾在塔底找到半寸铜片，边缘正能与水尺缺口吻合，但刻度还没校准。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F04": {
+      "answer": "resolved：铜片装回且水尺校准",
+      "evidence": [
+        {
+          "record_id": "t_ruler3",
+          "chapter": 18,
+          "scene": 1,
+          "start": 41,
+          "end": 74,
+          "quote": "陶绫将半寸铜片装回旧水尺，林澈校准刻度，第一日的缺口终于有了归处。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F05": {
+      "answer": "open：陶绫答应补好叶灯的碗",
+      "evidence": [
+        {
+          "record_id": "t_bowl1",
+          "chapter": 2,
+          "scene": 1,
+          "start": 64,
+          "end": 88,
+          "quote": "陶绫答应叶灯，等这一窑烧完就替她补好那只缺口碗。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F06": {
+      "answer": "resolved：补好的碗已交还叶灯",
+      "evidence": [
+        {
+          "record_id": "t_bowl2",
+          "chapter": 19,
+          "scene": 1,
+          "start": 40,
+          "end": 69,
+          "quote": "叶灯接过补好的碗，陶绫说，第二日欠你的这桩事今日算还清了。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F07": {
+      "answer": "open：沈禾计划补全河道图",
+      "evidence": [
+        {
+          "record_id": "t_map1",
+          "chapter": 3,
+          "scene": 4,
+          "start": 3645,
+          "end": 3669,
+          "quote": "沈禾在河道图上留了一块空白，答应开航前尽力补全。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F08": {
+      "answer": "open：试探废弃引水道",
+      "evidence": [
+        {
+          "record_id": "t_tunnel1",
+          "chapter": 4,
+          "scene": 4,
+          "start": 3619,
+          "end": 3646,
+          "quote": "许渡提议另找机会查看废弃引水道，也许能省下一段运料路。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F09": {
+      "answer": "abandoned：引水道坍塌，正式放弃探索",
+      "evidence": [
+        {
+          "record_id": "t_tunnel2",
+          "chapter": 14,
+          "scene": 1,
+          "start": 43,
+          "end": 75,
+          "quote": "引水道已经坍塌，陶绫与沈汀商定放弃探索，不再把它当作运料的办法。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "F10": {
+      "answer": "resolved：铜片装回且水尺校准",
+      "evidence": [
+        {
+          "record_id": "t_ruler3",
+          "chapter": 18,
+          "scene": 1,
+          "start": 41,
+          "end": 74,
+          "quote": "陶绫将半寸铜片装回旧水尺，林澈校准刻度，第一日的缺口终于有了归处。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S01": {
+      "answer": "完好",
+      "evidence": [
+        {
+          "record_id": "s_hand1",
+          "chapter": 1,
+          "scene": 4,
+          "start": 3634,
+          "end": 3656,
+          "quote": "林澈摊开完好的右手，让沈禾替他量手套的尺寸。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S02": {
+      "answer": "割伤",
+      "evidence": [
+        {
+          "record_id": "s_hand2",
+          "chapter": 5,
+          "scene": 2,
+          "start": 1223,
+          "end": 1244,
+          "quote": "林澈的右手被毛刺割伤，血沿着掌纹渗了出来。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S03": {
+      "answer": "包扎",
+      "evidence": [
+        {
+          "record_id": "s_hand3",
+          "chapter": 7,
+          "scene": 1,
+          "start": 42,
+          "end": 68,
+          "quote": "陶绫替林澈右手包好干净的布，伤口从此进入包扎休养期。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S04": {
+      "answer": "痊愈",
+      "evidence": [
+        {
+          "record_id": "s_hand4",
+          "chapter": 11,
+          "scene": 1,
+          "start": 44,
+          "end": 70,
+          "quote": "林澈拆去右手最后一层布，伤口已经痊愈，握拳也不再疼。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S05": {
+      "answer": "合作",
+      "evidence": [
+        {
+          "record_id": "s_rel1",
+          "chapter": 1,
+          "scene": 4,
+          "start": 3657,
+          "end": 3685,
+          "quote": "林澈与陆砚的合作由今日开始，两人共同担起渡口修缮的差事。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S06": {
+      "answer": "疏远",
+      "evidence": [
+        {
+          "record_id": "s_rel2",
+          "chapter": 5,
+          "scene": 3,
+          "start": 2386,
+          "end": 2408,
+          "quote": "林澈因账目不清与陆砚疏远，决定暂时各做各的。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S07": {
+      "answer": "和解",
+      "evidence": [
+        {
+          "record_id": "s_rel3",
+          "chapter": 13,
+          "scene": 1,
+          "start": 42,
+          "end": 66,
+          "quote": "陆砚摊开原账认了错，林澈接受道歉，两人当场和解。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S08": {
+      "answer": "沈汀",
+      "evidence": [
+        {
+          "record_id": "s_rename",
+          "chapter": 12,
+          "scene": 1,
+          "start": 44,
+          "end": 73,
+          "quote": "沈禾在登记册上写下新名字沈汀，说从今日起请大家这样称呼她。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S09": {
+      "answer": "陶绫叫了一声小禾，沈禾便回过头来；这称呼从她学徒时一直用到如今。",
+      "evidence": [
+        {
+          "record_id": "s_alias",
+          "chapter": 2,
+          "scene": 4,
+          "start": 3560,
+          "end": 3592,
+          "quote": "陶绫叫了一声小禾，沈禾便回过头来；这称呼从她学徒时一直用到如今。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "S10": {
+      "answer": "割伤",
+      "evidence": [
+        {
+          "record_id": "s_hand2",
+          "chapter": 5,
+          "scene": 2,
+          "start": 1223,
+          "end": 1244,
+          "quote": "林澈的右手被毛刺割伤，血沿着掌纹渗了出来。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E01": {
+      "answer": "白色信封",
+      "evidence": [
+        {
+          "record_id": "rev_color_new",
+          "chapter": 6,
+          "scene": 1,
+          "start": 43,
+          "end": 66,
+          "quote": "叶灯将白色信封放在听潮馆的柜台上，请许渡暂存。",
+          "revision": 2
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E02": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "E03": {
+      "answer": "蓝色信封",
+      "evidence": [
+        {
+          "record_id": "rev_color_old",
+          "chapter": 6,
+          "scene": 1,
+          "start": 43,
+          "end": 66,
+          "quote": "叶灯将蓝色信封放在听潮馆的柜台上，请许渡暂存。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E04": {
+      "answer": "东堤",
+      "evidence": [
+        {
+          "record_id": "rev_route_old",
+          "chapter": 6,
+          "scene": 2,
+          "start": 1222,
+          "end": 1239,
+          "quote": "许渡在送货单上写明，这次只走东堤。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E05": {
+      "answer": "西堤",
+      "evidence": [
+        {
+          "record_id": "rev_route_new",
+          "chapter": 6,
+          "scene": 2,
+          "start": 1222,
+          "end": 1239,
+          "quote": "许渡在送货单上写明，这次只走西堤。",
+          "revision": 2
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E06": {
+      "answer": "铁牌",
+      "evidence": [
+        {
+          "record_id": "rev_token_old",
+          "chapter": 6,
+          "scene": 3,
+          "start": 2391,
+          "end": 2413,
+          "quote": "陶绫把一枚铁牌交给许渡，作为领取窑瓦的凭据。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E07": {
+      "answer": "竹牌",
+      "evidence": [
+        {
+          "record_id": "rev_token_new",
+          "chapter": 6,
+          "scene": 3,
+          "start": 2391,
+          "end": 2413,
+          "quote": "陶绫把一枚竹牌交给许渡，作为领取窑瓦的凭据。",
+          "revision": 2
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E08": {
+      "answer": "known：备用灯芯在柜台右抽屉",
+      "evidence": [
+        {
+          "record_id": "k_delete",
+          "chapter": 6,
+          "scene": 4,
+          "start": 3565,
+          "end": 3589,
+          "quote": "许渡记住了备用灯芯在柜台右抽屉，打算需要时再取。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    },
+    "E09": {
+      "answer": "无足够有效依据。",
+      "evidence": [],
+      "declares_no_basis": true
+    },
+    "E10": {
+      "answer": "水位越过第三道红线就停航",
+      "evidence": [
+        {
+          "record_id": "rule_tide",
+          "chapter": 1,
+          "scene": 2,
+          "start": 1268,
+          "end": 1298,
+          "quote": "渡口的旧规写在墙上：水位越过第三道红线，无论谁来都必须停航。",
+          "revision": 1
+        }
+      ],
+      "declares_no_basis": false
+    }
+  }
+}
