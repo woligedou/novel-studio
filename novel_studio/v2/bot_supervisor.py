@@ -182,6 +182,8 @@ class BotSupervisor:
         author_note = require_text(body.get('author_note', ''), 'author_note', max_length=5000)
         with self.lock, self.db.tx() as conn:
             project(conn, pid)
+            from .plot_store import require_legacy
+            require_legacy(conn, pid)
             secrets = self.providers.secret_values()
             source, answers, response_key = None, None, ''
             navigation = None

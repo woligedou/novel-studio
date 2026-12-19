@@ -132,6 +132,7 @@ export function CreationDesk() {
     setInstruction(''); notify('success', '创作任务已启动。')
   })
   if (!project) return <main className="v2-page"><h1>创作主编</h1><p>请先新建或选择作品。</p></main>
+  if (project.plot_enabled) return <main className="v2-page"><h1>剧情规划</h1><p>{project.title} 已启用区间创作。在 Bot 中查看全书节点、修订规划或继续当前节。</p><Button onClick={()=>setView('steward')}>打开剧情生成流程</Button></main>
   return <main className="v2-page creation-desk" aria-label="创作主编">
     <div className="v2-page-head"><div><h1>创作主编</h1><p>{project.title} · 全书 → 纲 → 节 → 章 → 六阶正文</p></div><div className="v2-actions"><Button onClick={() => setView('plan')}>作品资料</Button><Button icon={<RefreshCw size={15} />} disabled={!!busy} onClick={() => void act('refresh', async () => {})}>刷新</Button></div></div>
     {error ? <Callout tone="error" title="未完成操作">{error}</Callout> : null}

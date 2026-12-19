@@ -1177,6 +1177,13 @@ class ExtractV2:
                 merge(conn, pid, src, r["merged"])
                 r["complete"] = True
                 self._save(conn, jid, r, status="completed", error="")
+            # 只推进宿主已有的签后队列，不把派工失败写回已完成的提炼结果。
+            callback=getattr(self,'on_plot_completed',None)
+            if callback and not self.officer.stop.is_set():
+                try:
+                    callback(pid,jid)
+                except Exception:
+                    pass  # 持久化记录保留，可由作者重新核对待办。
         except Exception as exc:
             if self.officer.stop.is_set():
                 return

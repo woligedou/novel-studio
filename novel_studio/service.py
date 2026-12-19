@@ -228,8 +228,10 @@ class Service:
         with self.db.read() as conn:
             project = self._project(conn, project_id)
             chapters = repo.list_chapter_rows(conn, project_id)
+            from .v2 import plot_store
+            mode = plot_store.enabled(conn, project_id)
         return {
-            "project": repo.project_payload(project),
+            "project": repo.project_payload(project) | ({"plot_enabled": True} if mode else {}),
             "chapters": [repo.chapter_payload(row) for row in chapters],
         }
 
@@ -337,6 +339,8 @@ class Service:
     def create_chapter(self, project_id: str, payload: dict) -> dict:
         now = utc_now()
         with self.db.tx() as conn:
+            from .v2.plot_store import require_legacy
+            require_legacy(conn, project_id)
             self._project(conn, project_id)
             number = repo.next_chapter_number(conn, project_id)
             title = require_text(payload.get("title"), "title", max_length=MAX_TITLE, allow_none=True).strip()
@@ -424,6 +428,8 @@ class Service:
         digest = chapter_payload_hash(title, plan, content, annotations)
         new_revision = expected + 1
         with self.db.tx() as conn:
+            from .v2.plot_store import require_legacy
+            require_legacy(conn, project_id)
             current = self._chapter(conn, project_id, chapter_id)
             if int(current["revision"]) != expected:
                 raise stale_revision(expected, int(current["revision"]))
@@ -561,6 +567,9 @@ class Service:
     # 签收
     # ==================================================================
     def commit_chapter(self, project_id: str, chapter_id: str, payload: dict) -> dict:
+        from .v2.plot_store import require_legacy
+        with self.db.read() as conn:
+            require_legacy(conn, project_id)
         expected = require_int(payload.get("expected_revision"), "expected_revision", minimum=0)
         check_id = require_id(payload.get("check_id"), "check_id")
         idem_key = require_text(
@@ -643,6 +652,7 @@ class Service:
                 }
                 now = utc_now()
                 with self.db.tx() as conn:
+                    require_legacy(conn, project_id)
                     current = self._chapter(conn, project_id, chapter_id)
                     current_project = self._project(conn, project_id)
                     if (int(current['revision']) != expected or current['draft_hash'] != draft_hash
@@ -695,6 +705,7 @@ class Service:
             # 3) 宿主事务：二次校验 + 发布指针与正文版本。
             try:
                 with self.db.tx() as conn:
+                    require_legacy(conn, project_id)
                     current_chapter = self._chapter(conn, project_id, chapter_id)
                     current_project = self._project(conn, project_id)
                     if (
@@ -1037,6 +1048,9 @@ class Service:
         return summary, "\n\n".join(parts)
 
     def generate(self, project_id: str, chapter_id: str, payload: dict) -> dict:
+        from .v2.plot_store import require_legacy
+        with self.db.read() as conn:
+            require_legacy(conn, project_id)
         expected = require_int(payload.get("expected_revision"), "expected_revision", minimum=0)
         task = require_text(payload.get("task"), "task", max_length=20, allow_empty=False).strip().lower()
         if task not in VALID_TASKS:
@@ -1115,6 +1129,8 @@ class Service:
         now = utc_now()
         candidate_id = new_id("cand")
         with self.db.tx() as conn:
+            from .v2.plot_store import require_legacy
+            require_legacy(conn, project_id)
             current = self._chapter(conn, project_id, chapter_id)
             if int(current["revision"]) != expected:
                 raise stale_revision(expected, int(current["revision"]))
@@ -1194,6 +1210,8 @@ class Service:
         now = utc_now()
         with self.db.tx() as conn:
             self._project(conn, project_id)
+            from .v2.plot_store import require_legacy
+            require_legacy(conn, project_id)
             chapter = self._chapter(conn, project_id, chapter_id)
             candidate = self._candidate(conn, project_id, chapter_id, candidate_id)
             if int(chapter["revision"]) != expected:

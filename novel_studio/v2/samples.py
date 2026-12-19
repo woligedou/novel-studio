@@ -332,6 +332,8 @@ class SampleService:
         run_id = new_id("srun")
         with self.db.tx() as conn:
             from .activity import assert_bot_access
+            from .plot_store import require_legacy
+            require_legacy(conn, project_id)
             assert_bot_access(conn, project_id)
             _chapter_context(conn, project_id, chapter_id)
             store.ensure_workflow(conn, project_id, chapter_id)

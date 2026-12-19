@@ -346,9 +346,16 @@ class CreationTests(DemoTestCase):
         with self.service.db.tx() as conn:
             data = dict(book['content'])
             data['specialist_opinions'] = [{'role': 'world_planner', 'output': marker}]
+            audit_marker = 'PRIVATE_PLANNER_AUDIT_NOTE'
+            data['memory_audits'] = [{'note': audit_marker}]
             conn.execute('UPDATE v3_creation_revisions SET content=? WHERE id=?', (store.dumps(data), book['id']))
+            approved = creation_context.planning_context(conn, self.pid, {'plans': [book['id']]})['approved_plans'][0]
+            self.assertNotIn('specialist_opinions', approved['content'])
+            self.assertNotIn('memory_audits', approved['content'])
+            self.assertEqual(approved['content']['ending'], data['ending'])
             context = creation_context.chapter_context(conn, self.pid, cid)
             self.assertNotIn(marker, context)
+            self.assertNotIn(audit_marker, context)
             self.assertIn(data['ending'], context)
             self.assertIn(marker, creation_context.revision(conn, self.pid, book['id'])['content'])
 

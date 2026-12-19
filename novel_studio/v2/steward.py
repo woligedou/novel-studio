@@ -399,6 +399,8 @@ class Steward:
             raise validation("此任务需要选择作品。")
         with self.db.tx() as conn:
             from .activity import assert_bot_access, bind_child
+            from .plot_store import require_legacy
+            require_legacy(conn, pid)
             assert_bot_access(conn, pid, dispatch_ref)
             route = self.providers.resolve("steward")
             p = project(conn, pid) if pid else None

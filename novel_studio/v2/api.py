@@ -31,6 +31,8 @@ class V2Api:
         self._route("GET", r"/api/v2/projects/(?P<pid>[^/]+)/progress", "production_progress")
         bot = r"/api/v2/projects/(?P<pid>[^/]+)/bot"
         self._route("GET", bot, "bot_state")
+        self._route('GET', bot+'/plot', 'plot_state')
+        self._route('POST', bot+'/plot', 'plot_command')
         long_memory = r'/api/v2/projects/(?P<pid>[^/]+)/long-memory'
         self._route('GET', long_memory+'/navigation', 'navigation_state')
         self._route('POST', long_memory+'/navigation/build', 'navigation_build')
@@ -147,6 +149,10 @@ class V2Api:
         self, name: str, params: dict[str, str], query: dict[str, str], body: dict
     ) -> Response:
         service = self.service
+        if name == 'plot_state':
+            return _json_body(service.plot.state(params['pid']))
+        if name == 'plot_command':
+            return _json_body(service.plot.command(params['pid'],body))
         if name == "production_progress":
             from .production_progress import state
             if query:

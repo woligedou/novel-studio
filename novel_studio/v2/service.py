@@ -28,8 +28,12 @@ class V2Service:
         self.steward = Steward(self.db, self.providers)
         self.creation = Creation(self.db, self.providers)
         self.bot = BotSupervisor(self)
+        from .plot_service import PlotService
+        self.plot = PlotService(self)
+        self.steward.extract_v2.on_plot_completed = self.plot.extracted
 
     def close(self) -> None:
+        self.plot.close()
         self.bot.close()
         self.creation.close()
         self.steward.close()

@@ -19,6 +19,9 @@ def delete(db, pid, body):
             raise not_found("PROJECT_NOT_FOUND", "作品不存在或已删除。")
         if body.get("title") != row["title"]:
             raise ApiError("PROJECT_CHANGED", "作品名称已变化，请刷新并重新确认。", status=409)
+        from . import plot_store
+        if plot_store.read(conn,pid)['phase']=='running':
+            raise ApiError('RUN_ACTIVE','剧情任务运行中，请先暂停。',status=409)
         for table in ("v2_runs", "v2_sample_runs", "v2_steward_jobs", "v3_creation_jobs", "v3_bot_tasks"):
             if conn.execute(f"SELECT 1 FROM {table} WHERE project_id=? AND status='running'", (pid,)).fetchone():
                 raise ApiError("RUN_ACTIVE", "作品有任务正在运行，请取消或等待完成后再删除。", status=409)

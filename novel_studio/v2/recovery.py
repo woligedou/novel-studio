@@ -11,6 +11,8 @@ from .agent_memory import source_valid
 def recover_final(db, project_id: str, chapter_id: str, run_id: str, body: dict, secrets: list[str]) -> dict:
     expected = require_int(body.get("expected_revision"), "expected_revision", minimum=0, maximum=10**9)
     with db.tx() as conn:
+        from .plot_store import require_legacy
+        require_legacy(conn, project_id)
         workflow = store.ensure_workflow(conn, project_id, chapter_id)
         run = store.run_row(conn, run_id)
         if run is None or run["project_id"] != project_id or run["chapter_id"] != chapter_id:

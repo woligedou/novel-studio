@@ -204,6 +204,7 @@ def chapter_coordinate(conn, pid, cid):
 
 
 def chapter_context(conn, pid, cid):
+    from .agent_memory import plan_text
     link = chapter_link(conn, pid, cid, strict=True)
     if not link:
         return ''
@@ -212,7 +213,7 @@ def chapter_context(conn, pid, cid):
     book = revision(conn, pid, arc['parent_id'])
     # 书纲采用的是最终结构字段，专项岗的候选/追问只是工作底稿，仍完整保留在版本历史。
     # 不能把未采用备选一并冠以“作者确认”传给正文和审阅，反复制造假冲突。
-    book_data = {key: value for key, value in store.loads(book['content'], {}).items() if key != 'specialist_opinions'}
+    book_data = store.loads(plan_text(book), {})
     arc_data = next(x for x in book_data['arcs'] if x['key'] == arc['target_key'])
     section = next(x for x in store.loads(arc['content'], {})['sections'] if x['key'] == row['target_key'])
     return '【作者确认的全书/纲/节定位｜未来计划不是既成事实，秘密不等于角色知情】\n' + canonical_json({
@@ -222,6 +223,8 @@ def chapter_context(conn, pid, cid):
 
 
 def require_chapter_turn(conn, pid, cid):
+    from .plot_store import require_legacy
+    require_legacy(conn, pid)
     link = chapter_link(conn, pid, cid, strict=True)
     if not link:
         return
@@ -238,10 +241,13 @@ def require_chapter_turn(conn, pid, cid):
 
 def planning_context(conn, pid, deps):
     from .agent_memory import plan_text
-    plans = [payload(conn, revision(conn, pid, rid)) for rid in deps.get('plans', [])]
-    for plan in plans:
-        if plan['kind'] == 'direction':
-            plan['content'] = store.loads(plan_text(revision(conn, pid, plan['id'])), {})
+    plans = []
+    for rid in deps.get('plans', []):
+        row = revision(conn, pid, rid)
+        plan = payload(conn, row)
+        # 工作底稿可在历史中追溯，但不能借“作者已确认”传入下一级规划。
+        plan['content'] = store.loads(plan_text(row), {})
+        plans.append(plan)
     from .story_sandbox import adopted
     references = adopted(conn, pid)
     return {'author_settings': project(conn, pid),

@@ -1,3 +1,4 @@
+import { PlotPanel } from './PlotPanel'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { ArrowRight, BookOpen, Bot, Brain, Check, CircleHelp, Clock3, FileText, Globe2, History, MessageSquare, Play, RefreshCw, ScrollText, Settings2, Square, Workflow } from 'lucide-react'
 import { errorMessage } from '../api'
@@ -94,6 +95,7 @@ export function BotSupervisor({ onOpenSteward, onOpenWorkbench, workspaceOpen }:
   onOpenSteward: (jobId?: string) => void; onOpenWorkbench: (view: ViewKind) => void; workspaceOpen: boolean
 }) {
   const { project, chapters, dirty, planDirty, openChapter, setView, notify, refreshProject } = useWorkspace()
+  const [plotOn,setPlotOn]=useState(false)
   const pid = project?.id
   const [state, setState] = useState<BotState>(emptyState)
   const [selectedId, setSelectedId] = useState('')
@@ -228,7 +230,8 @@ export function BotSupervisor({ onOpenSteward, onOpenWorkbench, workspaceOpen }:
     </div>
     {error ? <Callout tone="error" title="Bot 操作未完成">{error}</Callout> : null}
     {loadError ? <Callout tone="error" title="任务历史未能刷新">{loadError}</Callout> : null}
-    <div className="bot-layout">
+    <PlotPanel key={project.id} pid={project.id} dirty={dirty||planDirty} enabled={setPlotOn} changed={()=>void refreshProject()} />
+    <div className="bot-layout" style={plotOn?{display:"none"}:undefined}>
       <div className="bot-main">
         <section className="bot-compose" aria-label="交给 Bot 的任务">
           <div className="bot-section-head"><h2><MessageSquare size={18} /> 和 Bot 继续创作</h2><Button size="sm" icon={<RefreshCw size={14} />} disabled={loading || !!busy} onClick={() => { setLoading(true); void load(generation.current) }}>刷新任务</Button></div>

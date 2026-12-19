@@ -460,7 +460,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     setPlanSaveError('')
     try {
       const updated = await api.updateProject(activeProject.id, current)
-      setProject(updated)
+      setProject({ ...updated, plot_enabled: project.plot_enabled })
       setProjects((prev) => prev.map((item) => (item.id === updated.id ? updated : item)))
       setPlanDraft(projectDraftOf(updated))
       setPlanDirty(false)

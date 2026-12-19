@@ -29,7 +29,7 @@ const ProductionProgress = lazy(() => import('./v2/ProductionProgress').then((mo
 type DialogKind = 'newProject' | 'newChapter' | 'export' | null
 
 export default function App() {
-  const { bootState, bootError, retryBoot, view, setView, openProgressTarget } = useWorkspace()
+  const { bootState, bootError, retryBoot, view, setView, openProgressTarget, project } = useWorkspace()
   const rightDrawer = useMediaQuery('(max-width: 1180px)')
   const leftDrawer = useMediaQuery('(max-width: 900px)')
   const [leftOpen, setLeftOpen] = useState(false)
@@ -165,7 +165,7 @@ export default function App() {
           <MemoryView />
         )}</Suspense>
 
-        {view === 'write' && !rightDrawer ? (
+        {view === 'write' && !project?.plot_enabled && !rightDrawer ? (
           <RightPanel onOpenCommit={() => setCommitting(true)} />
         ) : null}
       </div>

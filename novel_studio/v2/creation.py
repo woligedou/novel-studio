@@ -86,6 +86,8 @@ class Creation:
         with self.lock, self.db.tx() as conn:
             project(conn, pid)
             from .activity import assert_bot_access, bind_child
+            from .plot_store import require_legacy
+            require_legacy(conn,pid)
             assert_bot_access(conn, pid, dispatch_ref)
             idle(conn, pid)
             before = repo.next_chapter_number(conn, pid)
@@ -418,6 +420,8 @@ class Creation:
         with self.db.tx() as conn:
             project(conn, pid)
             from .activity import assert_bot_access
+            from .plot_store import require_legacy
+            require_legacy(conn,pid)
             assert_bot_access(conn, pid)
             idle(conn, pid)
             row = context.revision(conn, pid, rid)
@@ -452,6 +456,8 @@ class Creation:
         with self.db.tx() as conn:
             project(conn, pid)
             from .activity import assert_bot_access, bind_result
+            from .plot_store import require_legacy
+            require_legacy(conn,pid)
             assert_bot_access(conn, pid, dispatch_ref)
             idle(conn, pid)
             row = context.revision(conn, pid, rid)

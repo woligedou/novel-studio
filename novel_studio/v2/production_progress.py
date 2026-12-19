@@ -458,4 +458,26 @@ class Progress:
 
 def state(db, pid):
     with db.read() as conn:
-        return Progress(conn, pid).build()
+        from . import plot_store
+        if not plot_store.enabled(conn,pid):
+            return Progress(conn, pid).build()
+        s=plot_store.read(conn,pid)
+        preview=plot_store.snapshot(conn,pid)
+        stale=preview['hash']!=s['base']['hash']
+        labels={'ready':'开始本节','running':'查看本节进度','budget':'补充调用额度','choose_route':'选择路线',
+                'choose_candidate':'采用工作稿','decision':'处理裁判问题','awaiting_signature':'核对并签收正文',
+                'unknown':'核对发送结果','paused':'继续当前步骤','check_failed':'修复核对','signed':'进入下一节'}
+        finished=s['phase']=='signed' and s['index']+1==len(s['plan']['targets']) and not stale
+        label='重新核对起点' if stale else '终点归档' if finished else labels.get(s['phase'],'处理剧情问题')
+        target=dict(view='steward',kind='plot')
+        status='stale' if stale else 'complete' if finished else 'running' if s['phase']=='running' else 'generated'
+        detail=s.get('error') or s['target']['goal']
+        main=step('plot:work',label,status,detail,target)
+        groups=[dict(id='plot',title='剧情区间 · '+s['interval'],scope='section',steps=[main])]
+        for v in preview['prefix']:
+            cid=v['id']
+            groups.append(dict(id='plot:'+cid,title=f"第 {v['number']} 章",scope='chapter',chapter_id=cid,
+                steps=[step('signed:'+cid,'查看签收本','complete',f"已签第 {v['revision']} 版",dict(view='write',chapter_id=cid))]))
+        n=len(groups)
+        return dict(project_id=pid,groups=groups,summary=dict(total=n,complete=n-1+int(finished),generated=int(status=='generated'),stale=int(stale)),
+            next_step=None if finished else dict(step_id=main['id'],label=label,reason=detail,target=target))

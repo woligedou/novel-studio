@@ -69,6 +69,13 @@ export function EditorPane({
     return () => window.removeEventListener('keydown', handler)
   }, [chapter, dirty, saveChapter])
 
+  if (project?.plot_enabled) return <section className="pane pane-center" aria-label="写作区">
+    <div className="editor-scroll"><div className="editor-sheet">
+      <Button onClick={()=>setView('steward')}>查看区间稿、修订与签收</Button>
+      <Button onClick={onOpenExport} disabled={!chapter}>导出签收本</Button>
+      {chapter ? <><h2>第 {chapter.number} 章　{chapter.title}</h2>{chapter.needs_review&&<p>前文已改签，本章待复核。</p>}
+        <div style={{whiteSpace:'pre-wrap',lineHeight:2}}>{chapter.content}</div></>:<p>未签工作稿保存在 Bot 的剧情区间内。</p>}
+    </div></div></section>
   if (!project) {
     return (
       <section className="pane pane-center" aria-label="写作区">

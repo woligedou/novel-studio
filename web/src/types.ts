@@ -8,6 +8,7 @@ export interface Character {
 }
 
 export interface Project {
+  plot_enabled?: boolean
   id: string
   title: string
   genre: string

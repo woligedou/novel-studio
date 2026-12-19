@@ -311,3 +311,5 @@ def ensure_schema(db: Database) -> None:
             # 已部署前半片的 18 没有后续对象；同一事务按结构幂等补装。
             from .perception import install
             install(conn)
+        from . import plot_store
+        plot_store.install(conn)

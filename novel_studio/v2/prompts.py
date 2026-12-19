@@ -637,6 +637,11 @@ def build_prompt(
     if settings.get("instruction"):
         parts += ["【本次额外指令】", settings["instruction"]]
 
+    return _stage_handoff(parts, node_id, inputs, decisions)
+
+
+def _stage_handoff(parts, node_id, inputs, decisions):
+    """共用岗位、交接和输出约定；区间入口只提供已授权材料，不读旧作者上下文。"""
     base = next((item for item in inputs if item["node_id"] == BASE_NODES.get(node_id)), None)
     if node_id != "skeleton" and (not base or not (base.get("content") or "").strip()):
         raise ApiError("EMPTY_BASE_DRAFT", "本节点缺少有效的完整底稿；请先完成上游稿件。", status=409)
